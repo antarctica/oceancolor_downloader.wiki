@@ -6,3 +6,5 @@
 * Subsetting to lat/long box
 * Other datasets - NPP
 * Time series composites/climatologies
+* Progress bar
+* Warnings for large downloads
