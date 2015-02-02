@@ -8,3 +8,4 @@
 * Time series composites/climatologies
 * Progress bar
 * Warnings for large downloads
+* Cancel download button
