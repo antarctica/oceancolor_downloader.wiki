@@ -1,0 +1,11 @@
+Prior to official release of v1.0
+
+1. Check repo complies with QGIS plugin repo guidelines
+2. Finalise README and acknowledgements based on BASIS docs
+3. Create a LICENSE.txt
+4. Final testing
+5. Change ownership to BAS account
+6. See if we can use geo.antarctica.ac.uk/plugin.... or something
+7. Change metadata.txt
+8. Upload of QGIS plugin repo
+9. Create gh-pages based on readme doc
