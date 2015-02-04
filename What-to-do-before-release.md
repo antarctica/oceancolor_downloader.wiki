@@ -7,5 +7,7 @@ Prior to official release of v1.0
 5. Change ownership to BAS account
 6. See if we can use geo.antarctica.ac.uk/plugin.... or something
 7. Change metadata.txt
-8. Upload of QGIS plugin repo
-9. Create gh-pages based on readme doc
+8. Create a release and a DOI
+9. Ammend README with DOI in acknowledgements
+10. Upload to QGIS plugin repo
+11. Create gh-pages based on readme doc
