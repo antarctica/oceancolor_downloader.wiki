@@ -7,6 +7,7 @@ Prior to official release of v1.0
 5. Change ownership to BAS account **DONE**
 6. See if we can use geo.antarctica.ac.uk/plugin.... or something **YES we can**
 7. Change metadata.txt **DONE BUT check webpage etc... ok**
+NB: can I put DOI info in Metadata?
 8. Create a release and a DOI
 9. Ammend README with DOI in acknowledgements
 10. Upload to QGIS plugin repo
